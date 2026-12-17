@@ -11,7 +11,9 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 
 ## Technical Skills
 
-<img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/technical-skills-sql-corrected.png" width="100%" alt="Technical Skills"/>
+<picture>
+  <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/technical-skills-sql-corrected.png" width="100%" alt="Technical Skills"/>
+</picture>
 
 ## Featured Portfolio Projects
 
