@@ -3,7 +3,7 @@
 
 **Empowering through Data**
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=120&section=header)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=100&section=header)
 
 ## About Me
 
@@ -11,36 +11,33 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 
 ## Technical Skills
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="30"/> **SQL** &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="30"/> **Python** &nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/11.0.0/icons/powerbi.svg" height="30"/> **Power BI** &nbsp;&nbsp;
-<img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" height="30"/> **Excel** &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" height="30"/> **JSON** &nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/HumanSignal/label-studio/develop/images/heartex_icon_opossum_green.svg" height="30"/> **Label Studio** &nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/audacity/0000CC" height="30"/> **Audacity**
+| | | |
+|:---:|:---:|:---:|
+| ![SQL Server](https://img.shields.io/badge/SQL_Server-B91C1C?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) |
+| ![Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) | ![JSON](https://img.shields.io/badge/JSON-343A40?style=for-the-badge&logo=json&logoColor=white) | ![Label Studio](https://img.shields.io/badge/Label_Studio-E76F51?style=for-the-badge) |
+| ![Audacity](https://img.shields.io/badge/Audacity-3454D1?style=for-the-badge&logo=audacity&logoColor=white) | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge) |
 
 ## Featured Portfolio Projects
 
 | Project | Key Skills |
 |---|---|
-| [AI Video & Audio Annotation](https://github.com/tarnajit/AI-Video-Audio-Annotation) | Label Studio, JSON, Annotation |
-| [LLM Response Evaluation](https://github.com/tarnajit/LLM-Response-Evaluation) | AI Evaluation, Fact-Checking, Excel Dashboards |
-| [Audio Quality & Prosody Evaluation](https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation) | Audacity, Speech Evaluation |
-| [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
+| 🎬 [AI Video & Audio Annotation](https://github.com/tarnajit/AI-Video-Audio-Annotation) | Label Studio, JSON, Annotation |
+| 🤖 [LLM Response Evaluation](https://github.com/tarnajit/LLM-Response-Evaluation) | AI Evaluation, Fact-Checking, Excel |
+| 🎧 [Audio Quality & Prosody Evaluation](https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation) | Audacity, Speech Evaluation |
+| 🗄️ [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
 
 ## Areas of Expertise
 
 - Data Analysis & Business Intelligence
-- Advanced Excel & Data Reporting
+- Advanced Excel & Dashboard Reporting
 - Python & Pandas
 - SQL Data Cleaning & Validation
 - JSON Data Processing
 - AI Model Evaluation & Fact-Checking
-- Video and Audio Annotation
+- Video & Audio Annotation
 - Speech Quality & Prosody Evaluation
-- Data Transformation & Automation
-- Dashboard Development & Reporting
+- ETL & Data Automation
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=100&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=80&section=footer)
