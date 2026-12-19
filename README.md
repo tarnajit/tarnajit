@@ -26,16 +26,18 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 
 ## Areas of Expertise
 
-1\) Data Analysis & Business Intelligence<br>
-2\) Power BI, DAX & Power Query<br>
-3\) Advanced Excel & Dashboard Reporting<br>
-4\) Python, Pandas, NumPy & Matplotlib<br>
-5\) SQL Data Cleaning & Validation<br>
-6\) JSON Data Processing<br>
-7\) AI Model Evaluation & Fact-Checking<br>
-8\) Video & Audio Annotation<br>
-9\) Speech Quality & Prosody Evaluation<br>
-10\) ETL & Data Automation
+<p>
+1) Data Analysis & Business Intelligence<br>
+2) Power BI, DAX & Power Query<br>
+3) Advanced Excel & Dashboard Reporting<br>
+4) Python, Pandas, NumPy & Matplotlib<br>
+5) SQL Data Cleaning & Validation<br>
+6) JSON Data Processing<br>
+7) AI Model Evaluation & Fact-Checking<br>
+8) Video & Audio Annotation<br>
+9) Speech Quality & Prosody Evaluation<br>
+10) ETL & Data Automation
+</p>
 ---
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=80&section=footer)
