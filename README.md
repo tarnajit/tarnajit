@@ -23,6 +23,7 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 | 🤖 [LLM Response Evaluation](https://github.com/tarnajit/LLM-Response-Evaluation) | AI Evaluation, Fact-Checking, Excel Dashboards |
 | 🎧 [Audio Quality & Prosody Evaluation](https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation) | Audacity, Speech Evaluation |
 | 🗄️ [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
+| 📊 [Retail Sales Power BI Dashboard](https://github.com/tarnajit/Retail-Sales-PowerBI-Dashboard) | Power BI, DAX, Power Query, Data Modeling |
 
 ## Areas of Expertise
 
