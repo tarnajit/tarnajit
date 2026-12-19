@@ -38,6 +38,6 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 9) Speech Quality & Prosody Evaluation<br>
 10) ETL & Data Automation
 </p>
----
+
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=80&section=footer)
