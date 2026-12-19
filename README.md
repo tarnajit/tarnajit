@@ -27,15 +27,17 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 
 ## Areas of Expertise
 
-<p>&nbsp;&nbsp;1) Data Analysis & Business Intelligence</p>
-<p>&nbsp;&nbsp;2) Power BI, DAX & Power Query</p>
-<p>&nbsp;&nbsp;3) Advanced Excel & Dashboard Reporting</p>
-<p>&nbsp;&nbsp;4) Python, Pandas, NumPy & Matplotlib</p>
-<p>&nbsp;&nbsp;5) SQL Data Cleaning & Validation</p>
-<p>&nbsp;&nbsp;6) JSON Data Processing</p>
-<p>&nbsp;&nbsp;7) AI Model Evaluation & Fact-Checking</p>
-<p>&nbsp;&nbsp;8) Video & Audio Annotation</p>
-<p>&nbsp;&nbsp;9) Speech Quality & Prosody Evaluation</p>
-<p>&nbsp;&nbsp;10) ETL & Data Automation</p>
+<p>
+&nbsp;&nbsp;1)&nbsp;&nbsp; Data Analysis & Business Intelligence<br>
+&nbsp;&nbsp;2)&nbsp;&nbsp; Power BI, DAX & Power Query<br>
+&nbsp;&nbsp;3)&nbsp;&nbsp; Advanced Excel & Dashboard Reporting<br>
+&nbsp;&nbsp;4)&nbsp;&nbsp; Python, Pandas, NumPy & Matplotlib<br>
+&nbsp;&nbsp;5)&nbsp;&nbsp; SQL Data Cleaning & Validation<br>
+&nbsp;&nbsp;6)&nbsp;&nbsp; JSON Data Processing<br>
+&nbsp;&nbsp;7)&nbsp;&nbsp; AI Model Evaluation & Fact-Checking<br>
+&nbsp;&nbsp;8)&nbsp;&nbsp; Video & Audio Annotation<br>
+&nbsp;&nbsp;9)&nbsp;&nbsp; Speech Quality & Prosody Evaluation<br>
+10)&nbsp;&nbsp; ETL & Data Automation
+</p>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=80&section=footer)
