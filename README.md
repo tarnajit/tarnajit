@@ -22,10 +22,10 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 | 🎬 [AI Video & Audio Annotation](https://github.com/tarnajit/AI-Video-Audio-Annotation) | Label Studio, JSON, Annotation |
 | 🤖 [LLM Response Evaluation](https://github.com/tarnajit/LLM-Response-Evaluation) | AI Evaluation, Fact-Checking, Excel Dashboards |
 | 🎧 [Audio Quality & Prosody Evaluation](https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation) | Audacity, Speech Evaluation |
-| 🗄️ [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
-| 📊 [Retail Sales Power BI Dashboard](https://github.com/tarnajit/Retail-Sales-PowerBI-Dashboard) | Power BI, DAX, Power Query, Data Modeling |
-| 📗 [Microsoft Excel Data Analysis Dashboard](https://github.com/tarnajit/Microsoft-Excel-Data-Analysis-Dashboard) | Microsoft Excel, Excel Formulas, Data Cleaning, Interactive Dashboards |
-| 📙 [Microsoft PowerPoint Corporate Presentation Design](https://github.com/tarnajit/Microsoft-PowerPoint-Corporate-Presentation-Design) | Microsoft PowerPoint, Presentation Design, Charts, Visual Storytelling |
+| <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/project-icons/sql-server.png" alt="SQL Server" width="20" height="20"> [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
+| <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/project-icons/power-bi.png" alt="Power BI" width="20" height="20"> [Retail Sales Power BI Dashboard](https://github.com/tarnajit/Retail-Sales-PowerBI-Dashboard) | Power BI, DAX, Power Query, Data Modeling |
+| <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/project-icons/microsoft-excel.png" alt="Microsoft Excel" width="20" height="20"> [Microsoft Excel Data Analysis Dashboard](https://github.com/tarnajit/Microsoft-Excel-Data-Analysis-Dashboard) | Microsoft Excel, Excel Formulas, Data Cleaning, Interactive Dashboards |
+| <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/project-icons/microsoft-powerpoint.png" alt="Microsoft PowerPoint" width="20" height="20"> [Microsoft PowerPoint Corporate Presentation Design](https://github.com/tarnajit/Microsoft-PowerPoint-Corporate-Presentation-Design) | Microsoft PowerPoint, Presentation Design, Charts, Visual Storytelling |
 
 ## Areas of Expertise
 
