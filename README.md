@@ -30,18 +30,11 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 
 ## Areas of Expertise
 
-<p>
-&nbsp;&nbsp;1)&nbsp;&nbsp; Data Analysis & Business Intelligence<br>
-&nbsp;&nbsp;2)&nbsp;&nbsp; Power BI, DAX & Power Query<br>
-&nbsp;&nbsp;3)&nbsp;&nbsp; Advanced Microsoft Excel & Dashboard Reporting<br>
-&nbsp;&nbsp;4)&nbsp;&nbsp; Python, Pandas, NumPy & Matplotlib<br>
-&nbsp;&nbsp;5)&nbsp;&nbsp; SQL Data Cleaning & Validation<br>
-&nbsp;&nbsp;6)&nbsp;&nbsp; JSON Data Processing<br>
-&nbsp;&nbsp;7)&nbsp;&nbsp; AI Model Evaluation & Fact-Checking<br>
-&nbsp;&nbsp;8)&nbsp;&nbsp; Video & Audio Annotation<br>
-&nbsp;&nbsp;9)&nbsp;&nbsp; Speech Quality & Prosody Evaluation<br>
-10)&nbsp;&nbsp; ETL & Data Automation<br>
-11)&nbsp;&nbsp; Microsoft PowerPoint & Presentation Design
-</p>
+- I extract, clean, combine and validate data from multiple sources using SQL, preparing it for reliable reporting.
+- I build interactive dashboards and business intelligence reports in Microsoft Excel and Power BI, using DAX and Power Query.
+- I use Python, Pandas, NumPy and Matplotlib to analyse data, process JSON files, create visualisations and automate routine tasks.
+- I design professional Microsoft PowerPoint presentations that communicate business information through clear visuals.
+- I evaluate AI-generated responses for accuracy, relevance and quality, and verify factual claims.
+- I annotate video and audio data and assess speech quality, including clarity, naturalness and prosody.
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=80&section=footer)
