@@ -7,12 +7,12 @@
 
 ## About Me
 
-Data Analyst with 8+ years of experience in data analysis, reporting, data cleaning and business intelligence, along with freelance experience in AI evaluation and data annotation.
+Data Analyst with 8+ years of experience in data analysis, reporting, data cleaning and business intelligence, along with freelance experience in AI evaluation and data annotation. I use Microsoft Excel for dashboard reporting and Microsoft PowerPoint for professional presentation design.
 
 ## Technical Skills
 
 <picture>
-  <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/technical-skills-sql-corrected.png" width="100%" alt="Technical Skills"/>
+  <img src="https://raw.githubusercontent.com/tarnajit/tarnajit/main/technical-skills-updated.png" width="100%" alt="Technical Skills"/>
 </picture>
 
 ## Featured Portfolio Projects
@@ -24,20 +24,23 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 | 🎧 [Audio Quality & Prosody Evaluation](https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation) | Audacity, Speech Evaluation |
 | 🗄️ [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
 | 📊 [Retail Sales Power BI Dashboard](https://github.com/tarnajit/Retail-Sales-PowerBI-Dashboard) | Power BI, DAX, Power Query, Data Modeling |
+| 📗 Microsoft Excel – HR Analytics Dashboard | Microsoft Excel, Excel Formulas, Data Cleaning, Interactive Dashboards |
+| 📙 Microsoft PowerPoint – Corporate Presentation Design | Microsoft PowerPoint, Presentation Design, Charts, Visual Storytelling |
 
 ## Areas of Expertise
 
 <p>
 &nbsp;&nbsp;1)&nbsp;&nbsp; Data Analysis & Business Intelligence<br>
 &nbsp;&nbsp;2)&nbsp;&nbsp; Power BI, DAX & Power Query<br>
-&nbsp;&nbsp;3)&nbsp;&nbsp; Advanced Excel & Dashboard Reporting<br>
+&nbsp;&nbsp;3)&nbsp;&nbsp; Advanced Microsoft Excel & Dashboard Reporting<br>
 &nbsp;&nbsp;4)&nbsp;&nbsp; Python, Pandas, NumPy & Matplotlib<br>
 &nbsp;&nbsp;5)&nbsp;&nbsp; SQL Data Cleaning & Validation<br>
 &nbsp;&nbsp;6)&nbsp;&nbsp; JSON Data Processing<br>
 &nbsp;&nbsp;7)&nbsp;&nbsp; AI Model Evaluation & Fact-Checking<br>
 &nbsp;&nbsp;8)&nbsp;&nbsp; Video & Audio Annotation<br>
 &nbsp;&nbsp;9)&nbsp;&nbsp; Speech Quality & Prosody Evaluation<br>
-10)&nbsp;&nbsp; ETL & Data Automation
+10)&nbsp;&nbsp; ETL & Data Automation<br>
+11)&nbsp;&nbsp; Microsoft PowerPoint & Presentation Design
 </p>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0078D4&height=80&section=footer)
