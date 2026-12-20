@@ -24,8 +24,8 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 | 🎧 [Audio Quality & Prosody Evaluation](https://github.com/tarnajit/Audio-Quality-Prosody-Evaluation) | Audacity, Speech Evaluation |
 | 🗄️ [SQL Data Cleaning & Validation](https://github.com/tarnajit/SQL-Data-Cleaning-Validation) | SQL Server, Data Quality |
 | 📊 [Retail Sales Power BI Dashboard](https://github.com/tarnajit/Retail-Sales-PowerBI-Dashboard) | Power BI, DAX, Power Query, Data Modeling |
-| 📗 Microsoft Excel – HR Analytics Dashboard | Microsoft Excel, Excel Formulas, Data Cleaning, Interactive Dashboards |
-| 📙 Microsoft PowerPoint – Corporate Presentation Design | Microsoft PowerPoint, Presentation Design, Charts, Visual Storytelling |
+| 📗 [Microsoft Excel Data Analysis Dashboard](https://github.com/tarnajit/Microsoft-Excel-Data-Analysis-Dashboard) | Microsoft Excel, Excel Formulas, Data Cleaning, Interactive Dashboards |
+| 📙 [Microsoft PowerPoint Corporate Presentation Design](https://github.com/tarnajit/Microsoft-PowerPoint-Corporate-Presentation-Design) | Microsoft PowerPoint, Presentation Design, Charts, Visual Storytelling |
 
 ## Areas of Expertise
 
