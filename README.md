@@ -30,7 +30,7 @@ Data Analyst with 8+ years of experience in data analysis, reporting, data clean
 
 ## Areas of Expertise
 
-Experienced in extracting, cleaning and validating data with SQL and developing interactive Microsoft Power BI dashboards using DAX and Power Query. Skilled in Python (especially Pandas, NumPy & Matplotlib) for data analysis.
+Experienced in extracting, cleaning and validating data with SQL and developing interactive Microsoft Power BI dashboards using DAX and Power Query. Skilled in Python (especially Pandas, NumPy, Matplotlib and other libraries) for data analysis.
 
 Proficient in creating interactive dashboards, preparing business reports and handling bookkeeping in Microsoft Excel, as well as designing corporate presentations in Microsoft PowerPoint.
 
